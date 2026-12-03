@@ -1,0 +1,9 @@
+# 백업·작업 메모·미리보기는 올리지 않음
+index.backup-*.html
+*.md
+미리보기/
+배포용/
+배포용.zip
+.playwright-mcp/
+.DS_Store
+._*

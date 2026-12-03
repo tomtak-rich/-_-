@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260"><rect width="400" height="260" fill="#fff1ee"/>
+<circle cx="340" cy="56" r="38" fill="#ffe0d9"/>
+<path d="M30 232l22-70 26 20 24-52 30 36 22-46 30 60 24 52z" fill="#9ca3af"/><path d="M60 232l18-42 28 16 20-36 26 30 22 32z" fill="#6b7280"/><path d="M24 232h196" stroke="#4b5563" stroke-width="4"/>
+<rect x="90" y="196" width="22" height="10" fill="#c08457" transform="rotate(-18 100 200)"/>
+<g transform="rotate(6 300 150)"><path d="M236 52h128v170l-16-10-16 10-16-10-16 10-16-10-16 10-16-10-16 10z" fill="#fff" stroke="#d1d5db" stroke-width="3"/>
+<rect x="254" y="74" width="70" height="10" rx="5" fill="#e5e7eb"/><rect x="254" y="94" width="92" height="8" rx="4" fill="#e5e7eb"/><rect x="254" y="110" width="80" height="8" rx="4" fill="#e5e7eb"/>
+<text x="300" y="178" font-family="Arial,sans-serif" font-size="50" font-weight="900" fill="#e0442b" text-anchor="middle">+₩</text></g>
+</svg>
